@@ -7,6 +7,17 @@
 > (나중에 블로그 테마를 변경하고 싶다고 해도, post 디렉토리 데이터만 잘 유지되면 된다.)
 
 
+# 게시글 디렉토리
+```shell
+ㄴcontent
+  ㄴ post
+    ㄴ {post-name}
+      ㄴ images
+        ㄴ image1.jpg
+      ㄴ index.md
+```
+
+
 # 블로그 글 작성 시나리오
 1. 노션에서 글 작성. (이미지, 표 등 자유롭게 삽입)
 2. 노션에서 Export Markdown 수행
